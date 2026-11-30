@@ -56,15 +56,6 @@ I’m a full stack developer with 10+ years of experience, focused on building s
 
 ---
 
-## 📈 Highlights
-
-- ✅ Delivered 10+ client projects to production with 99% satisfaction
-- 🚀 Improved data pipelines & insight accuracy by up to 40% using AI
-- 🔁 Integrated 10+ CRM systems seamlessly for enterprise workflows
-- ⚙️ Reduced microservice deployment time by 40% via CI/CD and Docker
-
----
-
 ## 📬 Reach Me
 
 Feel free to connect and collaborate!
