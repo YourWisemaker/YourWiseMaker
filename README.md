@@ -47,11 +47,34 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
 </details>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/pacman-contribution-graph.svg">
+</picture>
+
+<details>
+<summary>🕹️ More games on my contribution graph: Galaga, Breakout, Snake</summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/galaga-contribution-graph-dark.svg">
+  <img alt="Galaga played on my contribution graph" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/galaga-contribution-graph.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/breakout-contribution-graph-dark.svg">
+  <img alt="Breakout played on my contribution graph" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/breakout-contribution-graph.svg">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/snake-dark.svg">
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/snake.svg">
 </picture>
 
+</details>
+
 ## 🛠 Tech Stack
+
+![Main skills orbiting a W: TypeScript, Go, Rust, Python, PHP, Node.js, React, Next.js, AWS, Kubernetes, PostgreSQL and Laravel](assets/orbit.svg)
 
 ### 👨‍💻 Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -139,4 +162,4 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
 📧 [fitranto.arief@gmail.com](mailto:fitranto.arief@gmail.com)  
 🔗 [linkedin.com/in/arief-fitranto](https://www.linkedin.com/in/arief-fitranto)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:ff2a6d&height=110&section=footer" width="100%" alt="">
+<img src="assets/footer.svg" width="100%" alt="">
