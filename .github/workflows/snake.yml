@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Contribution graphics
 
 on:
   schedule:
@@ -25,12 +25,17 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+
       - name: Publish to the output branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir publish && cp dist/*.svg publish/ && cd publish
+          mkdir publish && cp dist/*.svg profile-3d-contrib/*.svg publish/ && cd publish
           git init -q -b output
           git add .
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update snake"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update graphics"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
