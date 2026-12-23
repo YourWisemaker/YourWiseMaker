@@ -96,6 +96,12 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
 ![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
+### 📓 Jupyter Notebook & Plugins
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![JupyterLab](https://img.shields.io/badge/JupyterLab-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![ipywidgets](https://img.shields.io/badge/ipywidgets-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![nbconvert](https://img.shields.io/badge/nbconvert-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
 ### 🤖 AI-Assisted Development
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
