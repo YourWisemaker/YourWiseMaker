@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Arief Fitranto (Wisemaker)
 
-Forward Deployed Engineer at ZOLO. Full stack, 11+ years, now mostly building LLM products.
+[![Forward Deployed Engineer at ZOLO. Full stack, 11+ years, now mostly building LLM products.](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2A6D&vCenter=true&width=620&height=40&lines=Forward+Deployed+Engineer+at+ZOLO;Full+stack%2C+11%2B+years;Building+LLM+products+and+AI+agents;Open+source+contributor)](https://github.com/DenverCoder1/readme-typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-wisemaker.web.id-ff2a6d)](https://wisemaker.web.id)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arief--fitranto-blue?logo=linkedin)](https://www.linkedin.com/in/arief-fitranto)
@@ -43,7 +43,20 @@ Open pull requests, not merged yet: [Stockfish](https://github.com/official-stoc
 
 Most of my client work is in private repos. One you can try is [Sol Hour](https://solhour.ai), an AI virtual DJ on the App Store and web. I owned it from build through public launch.
 
+## GitHub stats
+
+[![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=YourWisemaker&show_icons=true&show=prs_merged&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
+[![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=YourWisemaker&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
+[![Contribution streak](https://github-readme-stats-fast.vercel.app/api/streak?username=YourWisemaker&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/snake.svg">
+</picture>
+
 ## Tech stack
+
+[![Tech stack icons](https://skillicons.dev/icons?i=ts,js,py,php,java,react,nextjs,vue,angular,nodejs,nestjs,express,laravel,spring,tensorflow,rabbitmq,kafka,postgres,mysql,mongodb,firebase,aws,gcp,docker,kubernetes,terraform,githubactions,jenkins,jest&perline=15)](https://skillicons.dev)
 
 | Area | Tools |
 |---|---|
