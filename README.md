@@ -101,6 +101,7 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
 ![JupyterLab](https://img.shields.io/badge/JupyterLab-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![ipywidgets](https://img.shields.io/badge/ipywidgets-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![nbconvert](https://img.shields.io/badge/nbconvert-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ### 🤖 AI-Assisted Development
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
