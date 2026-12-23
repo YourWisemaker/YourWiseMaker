@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:ff2a6d&height=110&section=header" width="100%" alt="">
+
 # 👋 Hi, I'm Arief Fitranto (Wisemaker)
 
 [![Senior Software Engineer. Full stack, 11+ years, now mostly building LLM products.](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2A6D&vCenter=true&width=620&height=40&lines=Senior+Software+Engineer;Full+stack%2C+11%2B+years;Building+LLM+products+and+AI+agents;wisemaker.web.id)](https://github.com/DenverCoder1/readme-typing-svg)
@@ -6,6 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arief--fitranto-blue?logo=linkedin)](https://www.linkedin.com/in/arief-fitranto)
 [![Email](https://img.shields.io/badge/email-fitranto.arief%40gmail.com-red?logo=gmail)](mailto:fitranto.arief@gmail.com)
 [![Location](https://img.shields.io/badge/Based%20in-Yogyakarta-green)](https://maps.google.com/?q=Yogyakarta)
+![Profile views](https://komarev.com/ghpvc/?username=YourWisemaker&color=ff2a6d&label=Profile+views)
 
 ## About me
 
@@ -26,9 +29,18 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
 
 ## GitHub stats
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/profile-night-rainbow.svg">
+  <img alt="3D view of my contributions over the last year" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/profile-season-animate.svg">
+</picture>
+
 [![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=YourWisemaker&show_icons=true&show=prs_merged&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
 [![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=YourWisemaker&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
 [![Contribution streak](https://github-readme-stats-fast.vercel.app/api/streak?username=YourWisemaker&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
+
+[![Contributions over the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YourWisemaker&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Commits by hour, Yogyakarta time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YourWisemaker&theme=tokyonight&utcOffset=7)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YourWisemaker&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/snake-dark.svg">
@@ -120,3 +132,5 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
 🌐 [wisemaker.web.id](https://wisemaker.web.id)  
 📧 [fitranto.arief@gmail.com](mailto:fitranto.arief@gmail.com)  
 🔗 [linkedin.com/in/arief-fitranto](https://www.linkedin.com/in/arief-fitranto)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:ff2a6d&height=110&section=footer" width="100%" alt="">
