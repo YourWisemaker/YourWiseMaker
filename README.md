@@ -32,7 +32,7 @@ More about me and my work: **[wisemaker.web.id](https://wisemaker.web.id)**
   <img alt="3D view of my contributions over the last year" src="https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/profile-season-animate.svg">
 </picture>
 
-![GitHub stats across public and private repos: stars, commits, pull requests and issues](https://raw.githubusercontent.com/YourWisemaker/YourWiseMaker/output/stats.svg)
+![GitHub stats across public and private repos: stars, commits, pull requests and issues](assets/stats.svg)
 [![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=YourWisemaker&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
 [![Contribution streak](https://github-readme-stats-fast.vercel.app/api/streak?username=YourWisemaker&theme=tokyonight&hide_border=true)](https://github.com/pranesh-2005/github-readme-stats-fast)
 

@@ -1,10 +1,20 @@
-"""Print a stats card SVG, private repos included. Needs gh, logged in as LOGIN (or GH_TOKEN)."""
+"""Refresh assets/stats.svg on GitHub, private repos included.
+
+Runs daily from launchd on Arief's Mac, using the local gh login. It can't run in
+Actions: one of the orgs blocks classic tokens and a fine-grained token covers one owner.
+Use --dry-run to print the card without publishing it.
+"""
+import base64
 import json
+import re
 import subprocess
+import sys
 
 LOGIN = "YourWisemaker"
-# 1,810 PRs in Dec 2026, only 77 of them public.
-MIN_PULL_REQUESTS = 1000
+CARD = "repos/YourWisemaker/YourWiseMaker/contents/assets/stats.svg"
+COMMITS = "Commits (last 12 months)"
+# Not a GitHub account, so the daily commit doesn't count as a contribution.
+BOT = {"name": "stats-card job", "email": "stats-card@localhost"}
 QUERY = """query($login: String!) {
   user(login: $login) {
     repositories(ownerAffiliations: OWNER, first: 100, orderBy: {field: STARGAZERS, direction: DESC}) { nodes { stargazerCount } }
@@ -16,26 +26,30 @@ QUERY = """query($login: String!) {
 }"""
 
 
-def fetch():
+def gh(*args, body=None):
     out = subprocess.run(
-        ["gh", "api", "graphql", "-f", f"query={QUERY}", "-f", f"login={LOGIN}"],
-        check=True, stdout=subprocess.PIPE, text=True,
+        ["gh", "api", *args], input=body, check=True, stdout=subprocess.PIPE, text=True, timeout=60,
     ).stdout
-    return json.loads(out)["data"]
+    return json.loads(out)
 
 
 def rows(data):
     user = data["user"]
-    # A token without access to the private org repos returns low counts instead of an error.
-    if user["pullRequests"]["totalCount"] < MIN_PULL_REQUESTS:
-        raise SystemExit("Token can't see the private org repos, refusing to publish low counts")
     return [
         ("Stars earned", sum(r["stargazerCount"] for r in user["repositories"]["nodes"])),
-        ("Commits (last 12 months)", user["contributionsCollection"]["totalCommitContributions"]),
+        (COMMITS, user["contributionsCollection"]["totalCommitContributions"]),
         ("Pull requests", user["pullRequests"]["totalCount"]),
         ("Pull requests merged", user["merged"]["totalCount"]),
         ("Issues opened", user["issues"]["totalCount"]),
     ]
+
+
+def check_drop(stats, published):
+    """Losing access to an org lowers the commit count without an error, so stop on a big drop."""
+    old = int(re.search(re.escape(COMMITS) + r": ([\d,]+)", published)[1].replace(",", ""))
+    new = dict(stats)[COMMITS]
+    if new < old * 0.75:
+        raise SystemExit(f"Commits fell from {old:,} to {new:,}, not publishing. Check gh's repo access")
 
 
 def render(stats):
@@ -51,8 +65,31 @@ def render(stats):
   <text x="25" y="38" class="t">Arief Fitranto's GitHub Stats</text>
 {lines}
   <text x="25" y="207" class="s">Public and private repos</text>
-</svg>"""
+</svg>
+"""
+
+
+def main():
+    stats = rows(gh("graphql", "-f", f"query={QUERY}", "-f", f"login={LOGIN}")["data"])
+    card = render(stats)
+    if "--dry-run" in sys.argv:
+        print(card)
+        return
+    current = gh(CARD)
+    published = base64.b64decode(current["content"]).decode()
+    check_drop(stats, published)
+    if card == published:
+        print("No change")
+        return
+    gh("-X", "PUT", CARD, "--input", "-", body=json.dumps({
+        "message": "Refresh stats card",
+        "content": base64.b64encode(card.encode()).decode(),
+        "sha": current["sha"],
+        "author": BOT,
+        "committer": BOT,
+    }))
+    print("Published", dict(stats))
 
 
 if __name__ == "__main__":
-    print(render(rows(fetch())))
+    main()
