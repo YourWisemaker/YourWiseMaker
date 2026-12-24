@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/snake.yml]
+    paths: [.github/workflows/snake.yml, scripts/stats_card.py]
 
 permissions: {}
 
@@ -47,8 +47,35 @@ jobs:
           path: publish
           if-no-files-found: error
 
+  # Separate job so the token never shares a runner with third-party actions.
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build the stats card, or use the committed one until STATS_TOKEN is set
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -n "$GH_TOKEN" ]; then
+            python3 scripts/stats_card.py > assets/stats.svg
+          else
+            echo "::warning::STATS_TOKEN is not set, publishing the committed stats card"
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: stats
+          path: assets/stats.svg
+          if-no-files-found: error
+
   publish:
-    needs: generate
+    needs: [generate, stats]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -56,8 +83,8 @@ jobs:
     steps:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: graphics
           path: publish
+          merge-multiple: true
 
       - name: Publish to the output branch
         env:

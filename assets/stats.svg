@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="220" viewBox="0 0 467 220" role="img" aria-label="Stars earned: 92, Commits (last 12 months): 1,958, Pull requests: 1,810, Pull requests merged: 1,689, Issues opened: 116">
+  <style>text { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae } .t { font-size: 18px; fill: #70a5fd } .n { fill: #bf91f3 } .s { font-size: 11px; font-weight: 400 }</style>
+  <rect width="467" height="220" rx="4.5" fill="#1a1b27"/>
+  <text x="25" y="38" class="t">Arief Fitranto's GitHub Stats</text>
+  <text x="25" y="75">Stars earned</text><text x="442" y="75" text-anchor="end" class="n">92</text>
+  <text x="25" y="102">Commits (last 12 months)</text><text x="442" y="102" text-anchor="end" class="n">1,958</text>
+  <text x="25" y="129">Pull requests</text><text x="442" y="129" text-anchor="end" class="n">1,810</text>
+  <text x="25" y="156">Pull requests merged</text><text x="442" y="156" text-anchor="end" class="n">1,689</text>
+  <text x="25" y="183">Issues opened</text><text x="442" y="183" text-anchor="end" class="n">116</text>
+  <text x="25" y="207" class="s">Public and private repos</text>
+</svg>
